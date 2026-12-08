@@ -14,7 +14,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2600&pause=700&color=00C9A7&center=true&vCenter=true&width=750&height=36&lines=Breaking+Binaries;Indeed+Lazy;Tools+Provider;Also.+Unpredictable.+." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2600&pause=700&color=00C9A7&center=true&vCenter=true&width=750&height=36&lines=Breaking+Binaries;Indeed+Lazy;Tools+Provider;Also+Unpredictable" />
 
 <br/>
 
@@ -43,13 +43,13 @@ focus:
   - ImGui C++ Interfaces (Dear ImGui)
   - Memory Reading/Writing (Internal & External)
   - ARM32 Game Reversing on Emulators
-  - Debugging & Problem Solver
+  - Debugging & Problem Solving
 languages:
   - C#    # primary
   - C++   # ImGui interfaces
   - C     # learning
 community: Discord server with 10k+ members
-status: Not Active in Community.
+status: Not active in the community.
 ```
 
 <br/>
@@ -64,7 +64,7 @@ status: Not Active in Community.
 <br/>
 <blockquote align="justify">
 <i>
-I take games apart, figure out how they work, and provide's people Cheats to use. From C# WinForms tooling to C++ ImGui interfaces built on Dear ImGui, reading and writing game memory internally or externally on Windows within Emulators, I like living where low-level understanding meets clean user experience.
+I take games apart, figure out how they work, and share the cheats and tools I build with my community. From C# WinForms tooling to C++ ImGui interfaces built on Dear ImGui, reading and writing game memory internally or externally on Windows and emulators, I love living where low-level understanding meets a clean user experience.
 </i>
 </blockquote>
 <br/>
@@ -173,12 +173,12 @@ Desktop utilities and modding frameworks built on C# and WinForms, paired with C
 <table align="center">
 <tr>
 <td align="center">
-<img src="https://img.shields.io/badge/IDA%20Pro-00C9A7?style=flat-square" /><br/>
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Mme_de_Maintenon.jpg/250px-Mme_de_Maintenon.jpg" width="40" /><br/>
 <sub><b>IDA Pro</b></sub><br/>
 <sub><code>███████░░░</code> Proficient</sub>
 </td>
 <td align="center">
-<img src="[https://img.shields.io/badge/Cheat%20Engine-00C9A7?style=flat-square](https://www.udemy.com/course/noob-to-pro-in-cheat-engine-speed-course/?srsltid=AY6E963CE3K-QKgmmFU1164UPTXb9Z68U42L4f0XIe2fVEr5Lw7yG3Hl)" /><br/>
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Cheat_Engine_2023_Vector_Logo.svg/250px-Cheat_Engine_2023_Vector_Logo.svg.png" width="40" /><br/>
 <sub><b>Cheat Engine</b></sub><br/>
 <sub><code>███████░░░</code> Proficient</sub>
 </td>
@@ -245,12 +245,12 @@ Desktop utilities and modding frameworks built on C# and WinForms, paired with C
 <sub><code>████████░░</code> Advanced</sub>
 </td>
 <td align="center">
-<img src="https://img.shields.io/badge/IDA%20Pro-00C9A7?style=flat-square" /><br/>
+<img src="https://medium.com/the-singularity-is-near/static-analysis-of-net-framework-binary-ida-pro-newb-practice-9e7bc5aede49" width="40" /><br/>
 <sub><b>IDA Pro</b></sub><br/>
 <sub><code>███████░░░</code> Proficient</sub>
 </td>
 <td align="center">
-<img src="https://img.shields.io/badge/Cheat%20Engine-00C9A7?style=flat-square" /><br/>
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Cheat_Engine_2023_Vector_Logo.svg/250px-Cheat_Engine_2023_Vector_Logo.svg.png" width="40" /><br/>
 <sub><b>Cheat Engine</b></sub><br/>
 <sub><code>███████░░░</code> Proficient</sub>
 </td>
@@ -317,7 +317,7 @@ Desktop utilities and modding frameworks built on C# and WinForms, paired with C
 
 <blockquote>
 <sub>
-Running a Discord community of <b>10,000+ members</b> around modding, reverse engineering, and game development. Sharing builds, debugging together, and helping people get their first mod off the ground.
+Running a Discord community of <b>10,000+ members</b> around modding, reverse engineering, and game development. Sharing cheats, tools, and builds, debugging together, and helping people get their first mod off the ground.
 </sub>
 </blockquote>
 
