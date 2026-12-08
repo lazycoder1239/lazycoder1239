@@ -378,7 +378,7 @@ Running a Discord community of <b>10,000+ members</b> around modding, reverse en
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3500&pause=1000&color=00C9A7&center=true&vCenter=true&width=600&height=30&lines=Keep+Breaking.+Keep+Learning.;Code.+Think.+Rebuild.;Turning+Curiosity+Into+Working+Mods." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3500&pause=1000&color=00C9A7&center=true&vCenter=true&width=600&height=30&lines=Keep+Breaking.+Keep+Learning.;Sometimes+It's+not+Anticheat+but+Me.;Turning+Curiosity+Into+Working+Mods." />
 
 <br/><br/>
 
@@ -386,6 +386,6 @@ Running a Discord community of <b>10,000+ members</b> around modding, reverse en
 
 <br/>
 
-_Made with too many debuggers and a good night's sleep — Arpit_
+_Made with Caffiene and a good night's sleep — Arpit_
 
 </div>
