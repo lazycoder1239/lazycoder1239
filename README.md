@@ -5,7 +5,7 @@
 <!-- HERO: wave background + name + coding animation -->
 <img src="https://capsule-render.vercel.app/api?type=wave&height=60&color=0:0D1117,40:0d2d2d,100:0D1117&section=header&reversal=false" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=38&duration=1000&pause=1500&color=00C9A7&center=true&vCenter=true&width=560&height=70&lines=U%20know+me?%F0%9F!;uh%20Maybe;they+call+me%20lazycoder1239" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=38&duration=1000&pause=1500&color=00C9A7&center=true&vCenter=true&width=560&height=70&lines=U%20know+me?%9F!;uh%20Maybe;they+call%20me+lazycoder1239" />
 <br/>
 <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="400" />
 
