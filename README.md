@@ -245,7 +245,7 @@ Desktop utilities and modding frameworks built on C# and WinForms, paired with C
 <sub><code>████████░░</code> Advanced</sub>
 </td>
 <td align="center">
-<img src="https://medium.com/the-singularity-is-near/static-analysis-of-net-framework-binary-ida-pro-newb-practice-9e7bc5aede49" width="40" /><br/>
+<img src="https://media.licdn.com/dms/image/v2/D4E22AQGTWEFzwuWR-g/feedshare-shrink_800/B4EZ7ewrZ.HkAc-/0/1781853763506?e=2147483647&v=beta&t=9PyjRVV-QT97KwGaYiNzt2qWeLBEoCegqVYsyfLsQKE" width="40" /><br/>
 <sub><b>IDA Pro</b></sub><br/>
 <sub><code>███████░░░</code> Proficient</sub>
 </td>
