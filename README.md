@@ -54,6 +54,7 @@ status: Not active in the community.
 
 <br/>
 
+
 </td>
 <td valign="top" width="46%" align="center">
 
@@ -76,6 +77,34 @@ I take games apart, figure out how they work, and share the cheats and tools I b
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=2500&pause=900&color=00C9A7&center=true&vCenter=true&width=360&lines=const+passion+%3D+%22RE+%2B+Modding%22;if+(curious)+%7B+dig(deeper)+%7D;while+(learning)+%7B+grow()%3B+%7D" />
+</div>
+
+<br/>
+<!-- HIGHLIGHTS -->
+<div align="center">
+
+<h2><code>&gt; highlights</code></h2>
+
+<table>
+<tr>
+<td align="center" width="33%">
+<h1>👑</h1>
+<a href="https://www.youtube.com/@axc_corporation"><b>AXC CORPORATION</b></a><br/>
+<sub>Owner</sub>
+</td>
+<td align="center" width="33%">
+<h1>🧩</h1>
+<b>10K+</b><br/>
+<sub>Modding Empire</sub>
+</td>
+<td align="center" width="33%">
+<h1>💬</h1>
+<b>10K+</b><br/>
+<sub>Discord Members</sub>
+</td>
+</tr>
+</table>
+
 </div>
 
 <br/>
