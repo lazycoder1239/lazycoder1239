@@ -173,7 +173,7 @@ Desktop utilities and modding frameworks built on C# and WinForms, paired with C
 <table align="center">
 <tr>
 <td align="center">
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Mme_de_Maintenon.jpg/250px-Mme_de_Maintenon.jpg" width="40" /><br/>
+<img src="https://media.licdn.com/dms/image/v2/D4E22AQGTWEFzwuWR-g/feedshare-shrink_800/B4EZ7ewrZ.HkAc-/0/1781853763506?e=2147483647&v=beta&t=9PyjRVV-QT97KwGaYiNzt2qWeLBEoCegqVYsyfLsQKE" /><br/>
 <sub><b>IDA Pro</b></sub><br/>
 <sub><code>███████░░░</code> Proficient</sub>
 </td>
