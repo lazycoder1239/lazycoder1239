@@ -382,7 +382,7 @@ Running a Discord community of <b>10,000+ members</b> around modding, reverse en
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=164&color=gradient&text=What%20I%20cannot%20create%2C%20I%20do%20not%20understand&section=footer&fontColor=FFFFFF&fontSize=13&fontAlign=50&fontAlignY=69&reversal=true" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=164&color=gradient&text=Real%20One%20Stays&section=footer&fontColor=FFFFFF&fontSize=13&fontAlign=50&fontAlignY=69&reversal=true" width="100%" />
 
 <br/>
 
