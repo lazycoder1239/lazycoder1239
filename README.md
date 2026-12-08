@@ -1,6 +1,6 @@
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=lazycoder1239)
+![](https://komarev.com/ghpvc/?username=lazycoder1239&style=for-the-badge)
 
 <!-- HERO: wave background + name + coding animation -->
 <img src="https://capsule-render.vercel.app/api?type=wave&height=60&color=0:0D1117,40:0d2d2d,100:0D1117&section=header&reversal=false" width="100%" />
