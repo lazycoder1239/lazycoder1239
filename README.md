@@ -313,26 +313,6 @@ Desktop utilities and modding frameworks built on C# and WinForms, paired with C
 <tr>
 <td width="50%" valign="top" style="padding-right: 10px;">
 
-## GitHub Analytics
-
-<br/>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=lazycoder1239&theme=tokyonight&hide_border=true&background=0D1117&stroke=00C9A7&ring=00C9A7&fire=FF6F00&currStreakLabel=00C9A7&sideNums=00C9A7&currStreakNum=FFFFFF&dates=888888&sideLabels=888888" width="100%" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=lazycoder1239&theme=react-dark&bg_color=0D1117&color=00C9A7&line=00C9A7&point=FFFFFF&area=true&hide_border=true" width="100%" />
-
-</div>
-
-</td>
-<td width="50%" valign="top" style="padding-left: 10px;">
 
 ## Community
 
