@@ -59,7 +59,7 @@ status: Not active in the community.
 
 <br/>
 <br/>
-<img src="https://share.creavite.co/6b18330ed983116f2800686d.gif" width="390" />
+<img src="https://www.mediafire.com/file/1kvtnd2a0g1jqxv/standard+(3).gif/file" width="390" />
 
 <br/>
 <blockquote align="justify">
