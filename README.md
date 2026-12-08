@@ -14,7 +14,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2600&pause=700&color=00C9A7&center=true&vCenter=true&width=750&height=36&lines=Breaking+Binaries;Rebuilding+Games;Shipping+Tools;Think.+Break.+Build." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2600&pause=700&color=00C9A7&center=true&vCenter=true&width=750&height=36&lines=Breaking+Binaries;Indeed+Lazy;Tools+Provider;Also.+Unpredictable.+." />
 
 <br/>
 
@@ -43,13 +43,13 @@ focus:
   - ImGui C++ Interfaces (Dear ImGui)
   - Memory Reading/Writing (Internal & External)
   - ARM32 Game Reversing on Emulators
-  - Debugging & Fixing Project Errors
+  - Debugging & Problem Solver
 languages:
   - C#    # primary
   - C++   # ImGui interfaces
   - C     # learning
 community: Discord server with 10k+ members
-status: Always tinkering
+status: Not Active in Community.
 ```
 
 <br/>
@@ -64,7 +64,7 @@ status: Always tinkering
 <br/>
 <blockquote align="justify">
 <i>
-I take games apart, figure out how they tick, and put them back together better. From C# WinForms tooling to C++ ImGui interfaces built on Dear ImGui, reading and writing game memory internally or externally on Windows, I like living where low-level understanding meets clean user experience.
+I take games apart, figure out how they work, and provide's people Cheats to use. From C# WinForms tooling to C++ ImGui interfaces built on Dear ImGui, reading and writing game memory internally or externally on Windows within Emulators, I like living where low-level understanding meets clean user experience.
 </i>
 </blockquote>
 <br/>
@@ -178,7 +178,7 @@ Desktop utilities and modding frameworks built on C# and WinForms, paired with C
 <sub><code>███████░░░</code> Proficient</sub>
 </td>
 <td align="center">
-<img src="https://img.shields.io/badge/Cheat%20Engine-00C9A7?style=flat-square" /><br/>
+<img src="[https://img.shields.io/badge/Cheat%20Engine-00C9A7?style=flat-square](https://www.udemy.com/course/noob-to-pro-in-cheat-engine-speed-course/?srsltid=AY6E963CE3K-QKgmmFU1164UPTXb9Z68U42L4f0XIe2fVEr5Lw7yG3Hl)" /><br/>
 <sub><b>Cheat Engine</b></sub><br/>
 <sub><code>███████░░░</code> Proficient</sub>
 </td>
